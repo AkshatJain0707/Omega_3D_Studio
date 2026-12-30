@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OMEGA Asset Record",
+  "type": "object",
+  "required": [
+    "asset_id",
+    "name",
+    "route",
+    "source",
+    "licence",
+    "status"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "route": {
+      "enum": [
+        "PROCEDURAL",
+        "LICENSED_ASSET",
+        "USER_SUPPLIED",
+        "DATA_DERIVED",
+        "PRE_RENDERED",
+        "PLACEHOLDER"
+      ]
+    },
+    "source": {
+      "type": "string"
+    },
+    "creator": {
+      "type": "string"
+    },
+    "licence": {
+      "type": "string"
+    },
+    "licence_url": {
+      "type": "string"
+    },
+    "retrieved_at": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "checksum_sha256": {
+      "type": "string"
+    },
+    "modifications": {
+      "type": "string"
+    },
+    "commercial_use": {
+      "enum": [
+        "YES",
+        "NO",
+        "CONDITIONAL",
+        "UNKNOWN"
+      ]
+    },
+    "redistribution": {
+      "enum": [
+        "YES",
+        "NO",
+        "CONDITIONAL",
+        "UNKNOWN"
+      ]
+    },
+    "status": {
+      "enum": [
+        "MISSING",
+        "REVIEW",
+        "APPROVED",
+        "REJECTED"
+      ]
+    },
+    "affected_shots": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

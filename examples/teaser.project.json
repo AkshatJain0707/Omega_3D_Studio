@@ -1,0 +1,162 @@
+{
+  "title": "Core Awakening",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration": 12,
+  "seed": 7,
+  "render": {
+    "backend": "web-webgl",
+    "tone_mapping": "ACES",
+    "exposure": 1.05,
+    "samples": 1
+  },
+  "style": {
+    "name": "Cinematic abstract product motion",
+    "cadence_fps": 24,
+    "art_direction": "A cool metallic core emerges from a dark technical environment with warm orange accents.",
+    "palette": {
+      "dominant": "midnight blue",
+      "support": "steel blue",
+      "accent": "amber"
+    },
+    "never_does": [
+      "No text overlays",
+      "No unseeded randomness",
+      "No unsupported render claims"
+    ]
+  },
+  "shots": [
+    {
+      "id": "SH_001",
+      "start": 0,
+      "end": 3.5,
+      "purpose": "Hook: a core wakes in darkness",
+      "size": "close",
+      "action": "Core scales into view while camera pushes in",
+      "light": "Cool key with warm rim",
+      "transition": "Cut on ring activation",
+      "camera": {
+        "from": [
+          0,
+          0.5,
+          9
+        ],
+        "to": [
+          0,
+          0.3,
+          6.8
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lens_mm": 50
+      }
+    },
+    {
+      "id": "SH_002",
+      "start": 3.5,
+      "end": 7.5,
+      "purpose": "Reveal: orbital system surrounds the core",
+      "size": "wide",
+      "action": "Camera arcs around the core",
+      "light": "Cool environment and warm practical accents",
+      "transition": "Motion match into overhead view",
+      "camera": {
+        "from": [
+          7.5,
+          1.5,
+          7.5
+        ],
+        "to": [
+          -5,
+          2.6,
+          10
+        ],
+        "target": [
+          0,
+          -0.2,
+          0
+        ],
+        "lens_mm": 35
+      }
+    },
+    {
+      "id": "SH_003",
+      "start": 7.5,
+      "end": 12,
+      "purpose": "Payoff: orbiting fragments gather into order",
+      "size": "medium",
+      "action": "Shards gather and rings settle",
+      "light": "Balanced cool key and amber rim",
+      "transition": "Fade out",
+      "camera": {
+        "from": [
+          0,
+          5,
+          9
+        ],
+        "to": [
+          0,
+          1.4,
+          11
+        ],
+        "target": [
+          0,
+          -1.1,
+          0
+        ],
+        "lens_mm": 40
+      }
+    }
+  ],
+  "audio": [
+    {
+      "sound": "drone",
+      "start": 0,
+      "end": 12,
+      "azimuth": [
+        0,
+        0
+      ],
+      "gain": 0.3
+    },
+    {
+      "sound": "whoosh",
+      "start": 2.5,
+      "end": 5.5,
+      "azimuth": [
+        -150,
+        60
+      ],
+      "gain": 0.6
+    },
+    {
+      "sound": "whoosh",
+      "start": 6.5,
+      "end": 9,
+      "azimuth": [
+        90,
+        -90
+      ],
+      "gain": 0.5
+    },
+    {
+      "sound": "chime",
+      "start": 10,
+      "end": 12,
+      "azimuth": [
+        0,
+        0
+      ],
+      "gain": 0.5
+    }
+  ],
+  "assets": [],
+  "references": [
+    "research/source-register.md",
+    "references/story-and-shots.md"
+  ]
+}

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OMEGA WebGPU TSL starter</title><style>html,body{margin:0;height:100%;overflow:hidden;background:#15171c}</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.webgpu.js","three/webgpu":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.webgpu.js","three/tsl":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.tsl.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script></head><body><script type="module">
+import * as THREE from 'three/webgpu';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const renderer=new THREE.WebGPURenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.AgXToneMapping;renderer.shadowMap.enabled=true;document.body.appendChild(renderer.domElement);await renderer.init();
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x15171c);
+const camera=new THREE.PerspectiveCamera(35,innerWidth/innerHeight,.1,100);camera.position.set(3,2,5);
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,.8,0);controls.enableDamping=true;
+const key=new THREE.DirectionalLight(0xfff1e0,2.5);key.position.set(4,6,3);key.castShadow=true;key.shadow.mapSize.set(1024,1024);scene.add(key,new THREE.AmbientLight(0x8090b0,.45));
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(20,20),new THREE.MeshStandardMaterial({color:0x555a60,roughness:.72}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;
+const hero=new THREE.Mesh(new THREE.TorusKnotGeometry(.55,.18,180,24),new THREE.MeshPhysicalMaterial({color:0xffc557,metalness:.75,roughness:.24}));hero.position.y=.95;hero.castShadow=true;hero.receiveShadow=true;scene.add(floor,hero);
+window.renderAt=(t)=>{hero.rotation.set(t*.13,t*.4,t*.07);controls.update();renderer.render(scene,camera);};window.ready=true;window.renderer=renderer;
+renderer.setAnimationLoop(()=>{if(!window.__OMEGA_CAPTURE__) {controls.update();renderer.render(scene,camera);}});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+</script></body></html>

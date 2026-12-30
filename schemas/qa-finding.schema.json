@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OMEGA QA Finding",
+  "type": "object",
+  "required": [
+    "finding_id",
+    "severity",
+    "status",
+    "location",
+    "observation",
+    "expected",
+    "actual",
+    "evidence",
+    "regression_test"
+  ],
+  "properties": {
+    "finding_id": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "S0",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "status": {
+      "enum": [
+        "OPEN",
+        "IN_PROGRESS",
+        "FIXED",
+        "ACCEPTED",
+        "WONT_FIX"
+      ]
+    },
+    "location": {
+      "type": "string"
+    },
+    "observation": {
+      "type": "string"
+    },
+    "expected": {
+      "type": "string"
+    },
+    "actual": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "root_cause": {
+      "type": "string"
+    },
+    "fix": {
+      "type": "string"
+    },
+    "regression_test": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

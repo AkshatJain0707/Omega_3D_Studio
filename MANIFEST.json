@@ -1,0 +1,331 @@
+{
+  "name": "OMEGA Studio",
+  "version": "3.0.0",
+  "created": "2026-12-30",
+  "files": {
+    ".gitignore": {
+      "bytes": 69,
+      "sha256": "52aebcccbff6371b2d1bffb0775f3d57dee0ce58d14fcf65a1aa15f881c69587"
+    },
+    "CHANGELOG.md": {
+      "bytes": 633,
+      "sha256": "0cc7b6b6be20513b0fc4f78418a645df459b042a9dfc95c2fd56b748f79985c3"
+    },
+    "README.md": {
+      "bytes": 2927,
+      "sha256": "e340ba48defcfd454e1d528bd3ddc188cf39a4c14cdf3101bff8e1741d5a48c1"
+    },
+    "SKILL.md": {
+      "bytes": 18291,
+      "sha256": "fd490246b13a4e805e469da1dc7a68bd3135a761ec698abd5de9e02db4e9a5e8"
+    },
+    "build_omega_studio.py": {
+      "bytes": 1579,
+      "sha256": "37ed7987d59ad82868547c6217a27f30531df42f5ee18cc473327b6ec8d4b42b"
+    },
+    "evals/cases.md": {
+      "bytes": 1731,
+      "sha256": "5fd4bb7bcd9f853492cc7f5ba1f05a312877da1a737b7af95029936ca10bf9f6"
+    },
+    "examples/teaser.project.json": {
+      "bytes": 3058,
+      "sha256": "68eb0e58bf57a7ac1c9cfac52d7ca2f30440d150339483cc18d3fe7fc70bc526"
+    },
+    "package.json": {
+      "bytes": 333,
+      "sha256": "908b99652c36b96935c777be0216bd9debf10cafdfe3fbdf20e9f38eb42e8e86"
+    },
+    "references/accessibility-and-delivery.md": {
+      "bytes": 1208,
+      "sha256": "a557e86407862f08faf7b3bebc9e2b4571c30d7582520955e05bbcbc84678c6c"
+    },
+    "references/agent-architecture.md": {
+      "bytes": 2797,
+      "sha256": "f347f89f2182d710d7a0b3290ccc383b09d6e08647375e9efb5e8252f06d2d64"
+    },
+    "references/animation-performance.md": {
+      "bytes": 1720,
+      "sha256": "a1ceb60f2686ff7b6a8b88b173c7c8c64c27f29a4cf0504fc45e42cafa8647f7"
+    },
+    "references/asset-provenance-and-licensing.md": {
+      "bytes": 1237,
+      "sha256": "089e9160d7067f4379d03db1a7d777f54e166c5c9f025397607bdd6d60e94051"
+    },
+    "references/audio-engineering.md": {
+      "bytes": 1131,
+      "sha256": "b8455a68fb57a9f104c92641cae316bc81eeb032c1a8d7fe7d7bec642d2e9ee0"
+    },
+    "references/audio-spatial.md": {
+      "bytes": 2360,
+      "sha256": "7e7e17dac9b4cfe441e19210b3ba2e22fd617d9e70d276b82086d75179c662fc"
+    },
+    "references/backend-blender.md": {
+      "bytes": 2824,
+      "sha256": "0157e91847265aef743e36358bb9079aab2de48d526944474ee19643a4108bbd"
+    },
+    "references/backend-web.md": {
+      "bytes": 3309,
+      "sha256": "4addd07b8055214763494231093c9d160160bfc1514cd65fcdf7c9a3832deb4e"
+    },
+    "references/character-rigging-motion.md": {
+      "bytes": 2116,
+      "sha256": "0044714ffe3ebaa768b28fd69edfd269735b904ae9b40510dc1e601d40a99b5f"
+    },
+    "references/cinematography-and-editing.md": {
+      "bytes": 1626,
+      "sha256": "e106e1309a5989fcc03bb50274b68db05ecc20a77333277b1d77d08d2deb5e40"
+    },
+    "references/compositing-and-finishing.md": {
+      "bytes": 1249,
+      "sha256": "2fdbe42ad08ddeaf081d41f2c4e888136adafc115ccc1198b81b9cbda9257707"
+    },
+    "references/critic-system.md": {
+      "bytes": 1883,
+      "sha256": "54315439d28b0d12ed806ef7f7539c27e3bc5d1a5c12ed2001f55b2b9a33ef19"
+    },
+    "references/cultural-and-devotional-review.md": {
+      "bytes": 1280,
+      "sha256": "702592b18aa2259e1377d58079ffd1d443552dc47c89f5f027695877eab2f7e0"
+    },
+    "references/environment-report.md": {
+      "bytes": 1564,
+      "sha256": "92e9ca6125b8e95bf32b4b78471655abd453394b769933db834ddcd31e26144c"
+    },
+    "references/environment-worldbuilding.md": {
+      "bytes": 1344,
+      "sha256": "cb4bf525b7d8bfa2505e3b937e38f97dbb782b7764563a5fcce8aaf12ca90ab5"
+    },
+    "references/evergreen-principles.md": {
+      "bytes": 3296,
+      "sha256": "e1aa0bfd7596fbf6026a8fa4a451675fb6e6356174d5d008ca0c2df1a04e4ce8"
+    },
+    "references/facial-animation-and-lipsync.md": {
+      "bytes": 1439,
+      "sha256": "86cf3e97f835fa61c3edc6d6bc57c401c2a32594e161cc7be5b86c34de348cb5"
+    },
+    "references/failure-atlas.md": {
+      "bytes": 3020,
+      "sha256": "534926013530b035fd5190cda36fdea5d77829abfec7ca9ef195a3371557a2a1"
+    },
+    "references/failure-diagnostics.md": {
+      "bytes": 1345,
+      "sha256": "a2a2d45d48a5b0b105d72d56b289b7880aab1ac36307532c61eed18cf8499e97"
+    },
+    "references/interactive-web-experience.md": {
+      "bytes": 1243,
+      "sha256": "475ade447a656344cdbc5ea51c4536027189e5343d0f313081e7db8ead3303da"
+    },
+    "references/lighting-and-colour.md": {
+      "bytes": 1810,
+      "sha256": "2ea55182131fbc15a092ea7c5aa5e5353c73e76cd77bc1508c0b3d3438388fdb"
+    },
+    "references/look-motion-realism.md": {
+      "bytes": 3178,
+      "sha256": "f58a483af6bbba5c25b4cd49840d8f0f1890252ba8de04861eed756fe88c97f8"
+    },
+    "references/material-response-lab.md": {
+      "bytes": 1651,
+      "sha256": "3223c3f975ba3f5cf81a76e388054090570fdddf46d3c0cbb0451c6380412f0c"
+    },
+    "references/materials-and-shading.md": {
+      "bytes": 2030,
+      "sha256": "fb11411bc1fed9cff028bc42e70c8e526a3a1bd7d946edecc435f88f42de2c5e"
+    },
+    "references/miniature-detail.md": {
+      "bytes": 1906,
+      "sha256": "b725df93f089e402c9f3750f24ab81dc11059df2d57d61069203dc81293abd38"
+    },
+    "references/observation-and-reference.md": {
+      "bytes": 1365,
+      "sha256": "557c393eebf38ee43aea24c50d0191cc14a3258c806a4c51b490564a8c374f5c"
+    },
+    "references/performance-and-voice-direction.md": {
+      "bytes": 1151,
+      "sha256": "739e01ee955e3ddc586bb255be4e125e91daa91256488cb55cab17343104da48"
+    },
+    "references/performance-budget.md": {
+      "bytes": 1341,
+      "sha256": "92f64561fb128d50a0935431bf93dad40511da2968b2f43cf55254d42116feec"
+    },
+    "references/performance-profiling.md": {
+      "bytes": 1184,
+      "sha256": "93ccdf35a5372392dbf9bae916f773720c74a5ed4b527a8cdd556f358b28cdd3"
+    },
+    "references/physics-and-simulation.md": {
+      "bytes": 1342,
+      "sha256": "7b5b99b0ccf3bee72cfb0d32c2613f756b8949c4a002ee88d1856e2b02e8f7a1"
+    },
+    "references/pipeline-interop-usd.md": {
+      "bytes": 2013,
+      "sha256": "eb4ca91251326517dbd64a8fa1db381b7f61490a6d93f1b67cc51fd421a6568f"
+    },
+    "references/production-budgeting.md": {
+      "bytes": 966,
+      "sha256": "6c356a07b46552934ea278956658586c49358badded9e1ddff337d5317e672a0"
+    },
+    "references/production-template.md": {
+      "bytes": 924,
+      "sha256": "d440a338055938de65fc0442cafd660d944d67056936b2efbd433d6bd3e0ee40"
+    },
+    "references/production-workflow.md": {
+      "bytes": 2638,
+      "sha256": "255caffba3face12293ce4a00893234eb589033ce6747cf3d3437c0d2b0bc9eb"
+    },
+    "references/qa-and-gates.md": {
+      "bytes": 3590,
+      "sha256": "6ebee922ea93cc9d714c0efafa9bb78c17005db36a0a66fa555ce32ef15e540b"
+    },
+    "references/qa-engineering.md": {
+      "bytes": 1941,
+      "sha256": "0fd3eaf8282728cafcdf720bb7601855073ef1b4b7a7abaf4a87a9aeb31a7088"
+    },
+    "references/real-data-and-matching.md": {
+      "bytes": 1457,
+      "sha256": "1707bc2671bbeba69bb04d03e1798ac291c351d51d1f395ba829188f5ddadd1d"
+    },
+    "references/realism-keywords-matrix.md": {
+      "bytes": 4182,
+      "sha256": "80a85ea464a9f144a2767f6b4d0d4ddb98025d0b2d922c33a5212d0af149435a"
+    },
+    "references/release-and-reproducibility.md": {
+      "bytes": 1018,
+      "sha256": "72ae311b955a950076ec3197f25910c62808001b73ee77d6847ad0751843f587"
+    },
+    "references/render-farm-and-queue.md": {
+      "bytes": 1198,
+      "sha256": "7b9bef072d43bae72942b367ad385c0891a6d80752ab3cd0769d2033660ba08f"
+    },
+    "references/research-and-tech-2026.md": {
+      "bytes": 4004,
+      "sha256": "6eabaae4820cf4653c47ef2ba808cef1004f02400fb79a26e1193d7fd58c6b39"
+    },
+    "references/roles-and-critic.md": {
+      "bytes": 2842,
+      "sha256": "09935d767ec00ca1b998e65387057401b3e5849c572e72b6eaa186dd18b68256"
+    },
+    "references/scene-architecture.md": {
+      "bytes": 1938,
+      "sha256": "36c5c0310915cefae194fd690c29f35950d42f47f84943a30e0aee7e519a61cb"
+    },
+    "references/scientific-visualization.md": {
+      "bytes": 1495,
+      "sha256": "ad9c40bd37cd6ef7b43aa7341e22547c53cc96850c92cc19d14a2d4901bd5eb2"
+    },
+    "references/security-and-licensing.md": {
+      "bytes": 2100,
+      "sha256": "576b875a1111583b9e666632e7ff9917b4c6af5a7857cd5ae5d0349eb15261f5"
+    },
+    "references/shader-and-proc-cookbook.md": {
+      "bytes": 2476,
+      "sha256": "ed09fc4ce3402fb2d4cde37d5c83beff95874e628ad2b6fcd1c83e5d2dd3e058"
+    },
+    "references/shot-design-bible.md": {
+      "bytes": 2165,
+      "sha256": "c0b60b2a2b53b5b28b5dd32e3d05bb26b13808b21d59cc737bc3497316164e18"
+    },
+    "references/story-and-shots.md": {
+      "bytes": 2426,
+      "sha256": "e61b3791e3a7a0e42b11ad08b66d73902722192d7d248151fc02feaf049036cd"
+    },
+    "references/styles/00-index.md": {
+      "bytes": 1577,
+      "sha256": "070330d476babbfb7784a2b71cf4b6f4f5247b252080afacb76d9ffa6fa83b1f"
+    },
+    "references/styles-encyclopedia.md": {
+      "bytes": 4587,
+      "sha256": "b6892bd7af922508e3d72e51ec94cf9bd0fa9f2023e5d2254a3d7d8eb88b6952"
+    },
+    "references/version-and-dependency-policy.md": {
+      "bytes": 1185,
+      "sha256": "7cb8576495ef7b7f64cc64af6032895a5e1d77c55884aac8a3c55cf4f7e3bd64"
+    },
+    "references/versions.md": {
+      "bytes": 2132,
+      "sha256": "1d77c7f2d6c76e4f26c19a53c0412772fcc1156b8773e120c00a18b4122e5f23"
+    },
+    "references/visual-effects-and-particles.md": {
+      "bytes": 1109,
+      "sha256": "2677e0119b4453c53edb564e1569ad6f75e04ed19d4a1f86ad226bbf2b63940b"
+    },
+    "requirements.txt": {
+      "bytes": 25,
+      "sha256": "b33aa44f85c8328d9c34d37fe5ed9e1073c11fd2a11ac302d887167b2e0a3ba7"
+    },
+    "research/source-register.md": {
+      "bytes": 2728,
+      "sha256": "1636ba48395397b6335225e860a77a314ec98449ab1021c0c260f6ddd668a157"
+    },
+    "research/technical-decisions.md": {
+      "bytes": 1504,
+      "sha256": "e428b6bc49f3550875cbd902a588c337fccb03f74848ac06a9c92c268690e2eb"
+    },
+    "schemas/agent-handoff.schema.json": {
+      "bytes": 1380,
+      "sha256": "60e5b9e271195453a8de7190cb095e7fef900eed000b0494356d6f46b27d2688"
+    },
+    "schemas/asset-record.schema.json": {
+      "bytes": 1432,
+      "sha256": "5b79c662d4c263280d3b625d6687bacaa7a558c27d1ad71188243630f56ddab5"
+    },
+    "schemas/project.schema.json": {
+      "bytes": 6497,
+      "sha256": "2d401e4afffccdf26ad1a0ffccd4c5b52050546edcef20fc4c93f04d3b7951fe"
+    },
+    "schemas/qa-finding.schema.json": {
+      "bytes": 1136,
+      "sha256": "c78f2a834bf1990fbd76dea6679544f3db70a463734ebcb86870f0e71bacd9b9"
+    },
+    "scripts/compare.py": {
+      "bytes": 1188,
+      "sha256": "0f6be76bb23ee40ec1f3c176aad35d3f6774033dce5d4cecae24a4e94c554a28"
+    },
+    "scripts/contact_sheet.py": {
+      "bytes": 479,
+      "sha256": "a031ab17b5744bb77a8ca722d03b1896704501c6ee536b5a1dc4522a1c99b6f6"
+    },
+    "scripts/package_project.py": {
+      "bytes": 1493,
+      "sha256": "7e479d546d7b729daddcbffce95e562322fb594e5d89d2ee43a9963c56d283d0"
+    },
+    "scripts/qa_frames.py": {
+      "bytes": 1328,
+      "sha256": "262c6fc94cffd32bd4e635d98359276d0c76387167ffa349ee9cde50fad90757"
+    },
+    "scripts/qa_suite.py": {
+      "bytes": 6189,
+      "sha256": "621ed1d89f0296b7ff4e0cab68848b77840feb4e24281c56f3ead10df0598997"
+    },
+    "scripts/render_web.mjs": {
+      "bytes": 4741,
+      "sha256": "b4729c9502dd4f6d15a4a09610b363b6375fc53abf492b1f078f16ba20caa442"
+    },
+    "scripts/spatialize.py": {
+      "bytes": 2712,
+      "sha256": "a5816de90e15d018cb7febe55a82d71e45b750b8ef23892e635fd31f967a27c0"
+    },
+    "scripts/validate_project.py": {
+      "bytes": 5397,
+      "sha256": "d2c3117c5cd1d5c601128786b48d59f1ab39c8dea2f5b13a053eb4be143d63f3"
+    },
+    "templates/blender_scene.py": {
+      "bytes": 4252,
+      "sha256": "206c03327f73cf175ae7eb760df0ea903bd596c138edab935cca92437387dd60"
+    },
+    "templates/web_scene.html": {
+      "bytes": 3730,
+      "sha256": "73fe899f48fc0ba7ffecb2f6443c66c886c8a3748f35cd8f938b6fd2865cf1ee"
+    },
+    "templates/webgpu_scene.html": {
+      "bytes": 2369,
+      "sha256": "c02f0fbeec9aa78cabe35c705959535b94a064a24875860d02bd72672d4ec27b"
+    },
+    "tests/test_spatialize.py": {
+      "bytes": 674,
+      "sha256": "befd5f8b553cde3d801dcd92b8a4e34742c7839511d0ea659ecc8693e65b5cb8"
+    },
+    "tests/test_validate_project.py": {
+      "bytes": 901,
+      "sha256": "6f72b053db1dfc39cb46af885771d1457c3c6e9cff67e1cfa6bf5e7f92c34844"
+    }
+  }
+}
